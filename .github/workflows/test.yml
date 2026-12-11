@@ -10,7 +10,7 @@ permissions:
 
 env:
   # renovate: datasource=pypi depName=poetry
-  POETRY_VERSION: "2.5.2"
+  POETRY_VERSION: "2.5.3"
 
 jobs:
   test:
